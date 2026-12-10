@@ -9,8 +9,8 @@ description: Engineering Materials Analysis
 1) Baseline Design
 
 Hand Calculations:
-<object data="/assets/your-file.pdf" type="application/pdf" width="100%" height="800px">
-  <p>Your browser does not support PDFs. <a href="/assets/your-file.pdf">Download the PDF</a> instead.</p>
+<object data="assets/Mater Proj.pdf" type="application/pdf" width="100%" height="800px">
+  <p>Your browser does not support PDFs. <a href="assets/Mater Proj.pdf">Download the PDF</a> instead.</p>
 </object>
 
 Results:
