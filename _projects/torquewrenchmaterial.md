@@ -6,11 +6,11 @@ description: Engineering Materials Analysis
 
 ---
 
-1) Baseline Design
+##1) Baseline Design
 
 Hand Calculations:
-<object data="assets/Mater Proj.pdf" type="application/pdf" width="100%" height="800px">
-  <p>Your browser does not support PDFs. <a href="assets/Mater Proj.pdf">Download the PDF</a> instead.</p>
+<object data="/workspaces/fa25-portfolio-djs492.github.io/assets/Mater Proj.pdf" type="application/pdf" width="100%" height="800px">
+  <p>Your browser does not support PDFs. <a href="/workspaces/fa25-portfolio-djs492.github.io/assets/Mater Proj.pdf">Download the PDF</a> instead.</p>
 </object>
 
 Results:
