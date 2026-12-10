@@ -10,8 +10,8 @@ description: Engineering Materials Analysis
 
 Hand Calculations:
 
-<object data="/assets/MaterProj.pdf" type="application/pdf" width="100%" height="800px">
-  <p>Your browser does not support PDFs. <a href="/assets/MaterProj.pdf">Download the PDF</a> instead.</p>
+<object data="{{ '/assets/MaterProj.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
+  <p>Your browser does not support PDFs. <a href="{{ '/assets/MaterProj.pdf' | relative_url }}">Download the PDF</a> instead.</p>
 </object>
 
 Results:
@@ -19,6 +19,7 @@ Results:
 Shaft:
 
 Max Stress: 35.56 ksi
+
 Deflection: 0.421 in
 
 Fillet:
@@ -35,17 +36,18 @@ Shaft:
 ![]({{ "assets/images/AnsysDeflection.png" | relative_url }}){: .aligned-image-r style="text-align: center;width: 600px"}
 
 Max Stress: 35.56 ksi
+
 Deflection: 0.421 in
 
 Handle:
 
 ![]({{ "assets/images/AnsysBug.png" | relative_url }}){: .aligned-image-r style="text-align: center;width: 600px"}
 
-This value is more than an order of magnitude off. Why?
+This value is almost an order of magnitude off! Why?
 
 Clamping the entirety of the drive means the fillet, a simulated surface with real deformation, is joined to the clamped drive, an ideal surface with no deformation. The top edge of the filet transitions between the two regions, creating a stress singularity that wouldn't exist in real life. The solution here is to only clamp the top face of the drive.
 
-![]({{ "assets/images/AnsysFilet.png" | relative_url }}){: .aligned-image-r style="text-align: center;width: 600px"}
+![]({{ "assets/images/AnsysFillet.png" | relative_url }}){: .aligned-image-r style="text-align: center;width: 600px"}
 
 Well, that's closer to our hand calculated value.
 
